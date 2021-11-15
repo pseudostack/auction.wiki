@@ -25,9 +25,16 @@ Auctioneer will see:
 
 Bidders will see:
 
-![](https://i.ibb.co/hVWHHsr/make-bid.png)
+
 
 All bidders and the auctioneer will be able to see who has the highest bid, and what their bid is.  
+
+Bidders will see:
+
+![](https://i.ibb.co/hVWHHsr/make-bid.png)
+
+Auctioner will see:
+
 ![](https://i.ibb.co/7bcmBKL/view-top-bidder.png)
 
 Once the timer has reached zero, the highest will will be deemed the winner of the auction.
