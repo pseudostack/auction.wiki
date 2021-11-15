@@ -20,9 +20,11 @@ The auctioneer, will be able to set the item's description and starting bid:
 Once the auction has started, a timer will start from 30 seconds and countdown to 0.  All bidders must submit their bids at this time.
 
 Auctioneer will see:
+
 ![](https://i.ibb.co/xHBHgBf/auction-started.png)
 
 Bidders will see:
+
 ![](https://i.ibb.co/hVWHHsr/make-bid.png)
 
 All bidders and the auctioneer will be able to see who has the highest bid, and what their bid is.  
