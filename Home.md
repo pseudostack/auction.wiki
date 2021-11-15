@@ -25,7 +25,7 @@ Auctioneer will see:
 
 Bidders will see:
 
-
+![](https://i.ibb.co/1sN4Xcj/bidder-auction-Started.png)
 
 All bidders and the auctioneer will be able to see who has the highest bid, and what their bid is.  
 
